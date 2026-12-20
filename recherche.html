@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recherche — Le Potager moderne</title>
+<link rel="stylesheet" href="style.css">
+<style></style>
+</head><body>
+<header class="site"><h1><a href="index.html">LE POTAGER MODERNE</a></h1>
+<a class="sommaire-link" href="index.html">Sommaire</a></header>
+<div class="breadcrumb-wrap" style="background:var(--papier)"><nav class="breadcrumb" style="max-width:900px;margin:0 auto;padding:.4rem 1.2rem;font-family:system-ui;font-size:.8rem;color:#666">Découvertes — recherche</nav></div>
+<main style="max-width:900px">
+<h2>Rechercher dans le livre</h2>
+<p>Recherche plein texte dans l'intégralité du <em>Potager moderne</em>. Essayez : « pucerons », « couche », « arrosage melon », « engrais liquide »...</p>
+<input id="q" type="search" placeholder="Votre recherche..." autocomplete="off" style="width:100%;padding:.7rem;font-size:1.05rem;border:2px solid var(--vert);border-radius:8px;font-family:system-ui">
+<div id="r" style="margin-top:1.2rem"></div>
+<nav class="pagenav"><span></span><a class="centre" href="index.html">&uarr; Sommaire</a><span></span></nav>
+</main>
+<footer>Le Potager moderne, Alfred Gressent (10<sup>e</sup> édition) — numérisation Gallica/BnF, domaine public. Site non officiel.</footer>
+<script>const q=document.getElementById('q'),r=document.getElementById('r');let IDX=[];fetch('search-index.json').then(x=>x.json()).then(d=>{IDX=d.map(o=>({u:o.u,t:o.t,x:o.x,n:N(o.t+' '+o.x)}));q.disabled=false;q.placeholder='Votre recherche...';});
+const N=(s)=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+q.addEventListener('input',()=>{const s=N(q.value.trim());
+if(s.length<3){r.innerHTML='';return}
+const words=s.split(/\s+/).filter(Boolean);let res=[];
+for(const o of IDX){let sc=0,ok=true;for(const w of words){const c=o.n.split(w).length-1;if(!c){ok=false;break}sc+=c}
+if(ok)res.push([sc,o])}
+res.sort((a,b)=>b[0]-a[0]);res=res.slice(0,12);
+r.innerHTML=res.length?res.map(([_,o])=>{
+const i=o.x.toLowerCase().indexOf(words[0]);const st=Math.max(0,i-80);
+return `<article style="margin-bottom:1rem;padding:.7rem 1rem;border:1px solid #e0d8c2;border-radius:8px;background:#fffdf7"><a href="${o.u}"><b>${o.t}</b></a><p style="margin:.3rem 0 0;font-size:.92rem">${i>=0?'…'+o.x.slice(st,st+260)+'…':o.x.slice(0,220)+'…'}</p></article>`}).join(''):'<p>Aucun résultat.</p>';});</script></body></html>

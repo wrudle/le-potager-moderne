@@ -1,0 +1,32 @@
+
+:root { --vert:#2f5233; --encre:#26231d; --papier:#faf7ef; --lien:#4a7a52; }
+* { box-sizing:border-box; }
+body { margin:0; font-family: Georgia,'Times New Roman',serif; background:var(--papier); color:var(--encre); line-height:1.65; }
+header.site { background:var(--vert); color:#fff; padding:1rem 1.5rem; display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:.5rem; }
+header.site a { color:#fff; text-decoration:none; }
+header.site h1 { margin:0; font-size:1.25rem; font-weight:normal; letter-spacing:.05em; }
+header.site .sommaire-link { font-family:system-ui; font-size:.85rem; border:1px solid rgba(255,255,255,.5); padding:.25rem .8rem; border-radius:1rem; }
+nav.breadcrumb { font-size:.8rem; opacity:.85; font-family:system-ui; }
+main { max-width:820px; margin:0 auto; padding:2rem 1.2rem 4rem; }
+h1,h2,h3,h4 { color:var(--vert); line-height:1.25; }
+h2 { margin-top:2.2rem; border-bottom:1px solid #d8e0d4; padding-bottom:.2rem; }
+p { text-align:justify; hyphens:auto; }
+a { color:var(--lien); }
+figure { margin:1.6rem auto; text-align:center; }
+figure img { max-width:100%; height:auto; border:1px solid #ccc; background:#fff; padding:6px; }
+figcaption { font-size:.85rem; font-style:italic; color:#555; margin-top:.4rem; }
+img { max-width:100%; height:auto; display:block; margin:1.4rem auto; border:1px solid #ccc; background:#fff; padding:6px; }
+table { border-collapse:collapse; margin:1rem auto; font-size:.95em; }
+td { border:1px solid #ccc; padding:.3rem .6rem; }
+nav.pagenav { display:flex; justify-content:space-between; align-items:center; margin:3rem 0 0; font-family:system-ui; font-size:.9rem; gap:1rem; }
+nav.pagenav a { color:var(--vert); text-decoration:none; }
+nav.pagenav .centre { white-space:nowrap; background:var(--vert); color:#fff !important; border-radius:1rem; padding:.35rem 1.2rem; }
+footer { text-align:center; font-size:.75rem; color:#777; padding:1.5rem; font-family:system-ui; }
+.sommaire ul { list-style:none; padding-left:0; }
+.sommaire .part { margin:1.6rem 0 .4rem; font-weight:bold; color:var(--vert); font-size:1.05rem; border-bottom:1px solid #d8e0d4; padding-bottom:.2rem; }
+.sommaire a { color:var(--encre); text-decoration:none; }
+.sommaire a:hover { text-decoration:underline; }
+.hero { text-align:center; padding:2.5rem 1rem; border-bottom:1px solid #d8e0d4; margin-bottom:2rem; }
+.hero .t { font-size:2rem; color:var(--vert); letter-spacing:.08em; }
+.hero .s { font-style:italic; color:#555; }
+.meta { font-family:system-ui; font-size:.75rem; color:#888; }

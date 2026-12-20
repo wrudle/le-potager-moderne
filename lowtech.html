@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Low-tech à la Gressent — Le Potager moderne</title>
+<link rel="stylesheet" href="style.css">
+<style>
+section.lt{background:#fffdf7;border:1px solid #e0d8c2;border-radius:12px;padding:1.2rem 1.4rem;margin:1.4rem 0;font-family:system-ui}
+.lt-head{display:flex;align-items:center;gap:.8rem}
+.lt-num{background:var(--vert);color:#fff;width:1.7rem;height:1.7rem;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:.9rem;flex-shrink:0}
+section.lt h3{margin:0 0 .5rem;color:var(--vert);font-size:1.15rem}
+.lt-quote{font-style:italic;background:#f0f5ec;padding:.7rem 1rem;border-left:3px solid var(--vert);border-radius:0 8px 8px 0;margin:.7rem 0;font-size:.95rem}
+.lt-chap{font-size:.9rem;margin:.7rem 0}
+.lt-links-t{font-weight:bold;font-size:.85rem;margin-bottom:.3rem}
+.lt-links ul{margin:0;padding-left:1.2rem;font-size:.9rem}
+.lt-links li{margin:.25rem 0}
+</style>
+</head><body>
+<header class="site"><h1><a href="index.html">LE POTAGER MODERNE</a></h1>
+<a class="sommaire-link" href="index.html">Sommaire</a></header>
+<div class="breadcrumb-wrap" style="background:var(--papier)"><nav class="breadcrumb" style="max-width:900px;margin:0 auto;padding:.4rem 1.2rem;font-family:system-ui;font-size:.8rem;color:#666">Découvertes — low-tech</nav></div>
+<main style="max-width:900px">
+<h2>Low-tech à la Gressent</h2>
+<p>Gressent était déjà, en son temps, un bricoleur d'économies : moule à cloche, coffres sur couche, pompes chiffrées au litre. Et si l'on branchait son traité sur l'électronique de loisirs et les low-tech d'aujourd'hui ? Six ponts entre le livre de 1900 et les technologies simples actuelles, chaque idée justifiée par un passage du texte et reliée aux projets qui la réalisent déjà.</p>
+<section class="lt">
+<div class="lt-head"><span class="lt-num">1</span><h3>🌡️ La sonde d&#x27;humidité du sol</h3></div>
+<p class="lt-quote">«&nbsp;Une planche bien mouillée peut se passer d&#x27;eau pendant huit jours et donner d&#x27;excellents résultats... il en est de la distribution de l&#x27;eau comme de celle de l&#x27;engrais : tout ou rien. La règle du seuil tout-ou-rien de Gressent est déjà celle d&#x27;un capteur relié à une pompe.&nbsp;»</p>
+<p class="lt-chap">📖 Dans le livre : <a href="04-4-arrosage.html">Chapitre Arrosage</a></p>
+<div class="lt-links"><div class="lt-links-t">🔧 Ce qui existe déjà aujourd'hui :</div>
+<ul><li><a href="https://docs.arduino.cc/tutorials/mkr-zero/mkr-zero-garden-automation/" target="_blank" rel="noopener">Tutoriel officiel Arduino : Home Gardening Automation</a></li><li><a href="https://www.opensourceecology.org/wiki/GardenBot" target="_blank" rel="noopener">GardenBot, le projet open source historique (Open Source Ecology)</a></li><li><a href="https://projecthub.arduino.cc/opulentcook/smart-plant-monitoring-system-c8b8ea" target="_blank" rel="noopener">Smart Plant Soil Monitor (Arduino Project Hub)</a></li></ul></div>
+</section><section class="lt">
+<div class="lt-head"><span class="lt-num">2</span><h3>🪟 L&#x27;ouverture automatique du châssis</h3></div>
+<p class="lt-quote">«&nbsp;Quand la température devient froide... et que la chaleur des couches diminue, on amène du fumier frais. Gressent décrit un asservissement manuel : la boucle de régulation existe, il ne manque que le capteur et le moteur.&nbsp;»</p>
+<p class="lt-chap">📖 Dans le livre : <a href="04-8-couches-chassis-et-cloches.html">Chapitre Couches, châssis et cloches</a></p>
+<div class="lt-links"><div class="lt-links-t">🔧 Ce qui existe déjà aujourd'hui :</div>
+<ul><li><a href="https://www.journeymanhq.com/738362/cheapest-way-to-automate-greenhouse-vents/" target="_blank" rel="noopener">Ouvre-vents automatiques sans électricité (vérins à paraffine)</a></li><li><a href="https://mulberrygreenhouses.com/blogs/going-off-the-grid/solar-powered-greenhouse-setup" target="_blank" rel="noopener">Ventilation de serre en solaire, dimensionnement</a></li></ul></div>
+</section><section class="lt">
+<div class="lt-head"><span class="lt-num">3</span><h3>📉 La journalisation de température</h3></div>
+<p class="lt-quote">«&nbsp;Le thermomètre ne doit jamais descendre au-dessous de 40 degrés, ni dépasser 30 degrés. Il règle chaque culture au thermomètre : il ne lui manque que l&#x27;enregistreur automatique et ses courbes.&nbsp;»</p>
+<p class="lt-chap">📖 Dans le livre : <a href="08-15-champignons.html">Fiche Champignons (aussi Melons, Laitues)</a></p>
+<div class="lt-links"><div class="lt-links-t">🔧 Ce qui existe déjà aujourd'hui :</div>
+<ul><li><a href="https://github.com/turtleshelp/automated-plant-monitoring" target="_blank" rel="noopener">Automated plant monitoring sur GitHub (journalisation capteurs)</a></li></ul></div>
+</section><section class="lt">
+<div class="lt-head"><span class="lt-num">4</span><h3>💧 L&#x27;arrosage goutte-à-goutte solaire</h3></div>
+<p class="lt-quote">«&nbsp;L&#x27;arrosage à la pompe est le plus prompt et le plus économique : bassins, pompe Ludon, pompe à brouette Dudon... ses plans de distribution d&#x27;eau sont le schéma exact d&#x27;un réseau goutte-à-goutte moderne.&nbsp;»</p>
+<p class="lt-chap">📖 Dans le livre : <a href="04-2-creation-du-potager-distribution-etendue-cloture-plan.html">Chapitre Création du potager (aussi Arrosage)</a></p>
+<div class="lt-links"><div class="lt-links-t">🔧 Ce qui existe déjà aujourd'hui :</div>
+<ul><li><a href="https://www.domotique-facile.fr/arrosage-automatique-esp32-esphome" target="_blank" rel="noopener">Arrosage automatique ESP32 + ESPHome selon l&#x27;humidité du sol</a></li><li><a href="https://esp32.co.uk/esp32-smart-irrigation-controller-with-esphome-and-home-assistant/" target="_blank" rel="noopener">Irrigation automatique ESP32 avec Home Assistant</a></li><li><a href="https://www.leroymerlin.fr/produits/kit-irrigation-solaire-50-goutteurs-waterdrop-pro-91189206.html" target="_blank" rel="noopener">Repère de prix : kit irrigation solaire du commerce</a></li></ul></div>
+</section><section class="lt">
+<div class="lt-head"><span class="lt-num">5</span><h3>🖨️ Impression 3D et découpe laser : l&#x27;héritière du moule à cloche</h3></div>
+<p class="lt-quote">«&nbsp;Si quelqu&#x27;un ne veut pas prendre la peine de fabriquer des cloches comme je l&#x27;indique... : son moule à cloche économique, avec dimensions complètes (40 cm de haut, 40 cm de diamètre à la base, 35 au milieu), est un fichier de fabrication avant l&#x27;heure, prêt à modéliser en 3D.&nbsp;»</p>
+<p class="lt-chap">📖 Dans le livre : <a href="04-8-couches-chassis-et-cloches.html">Chapitre Couches, châssis et cloches (fig. 43)</a></p>
+<div class="lt-links"><div class="lt-links-t">🔧 Ce qui existe déjà aujourd'hui :</div>
+<ul><li><a href="https://en.wikipedia.org/wiki/FarmBot" target="_blank" rel="noopener">FarmBot, le jardinier CNC open source (Wikipédia)</a></li><li><a href="https://lowtechlab.org/" target="_blank" rel="noopener">Low-tech Lab, la référence francophone des fabrications sobres</a></li></ul></div>
+</section><section class="lt">
+<div class="lt-head"><span class="lt-num">6</span><h3>🫙 Serres de récupération et cloches plastiques</h3></div>
+<p class="lt-quote">«&nbsp;Le calicot, et même le papier huilé, remplaceront le verre des châssis et des cloches : Gressent proposait déjà les matériaux de substitution économiques, ancêtres directs de la bouteille plastique et du polycarbonate.&nbsp;»</p>
+<p class="lt-chap">📖 Dans le livre : <a href="04-8-couches-chassis-et-cloches.html">Chapitre Couches, châssis et cloches (fig. 40)</a></p>
+<div class="lt-links"><div class="lt-links-t">🔧 Ce qui existe déjà aujourd'hui :</div>
+<ul><li><a href="https://lowtechlab.org/wiki/FR/serre_low_tech" target="_blank" rel="noopener">Serre Low Tech du Low-tech Lab (tutoriel complet)</a></li><li><a href="https://pretabricoler.fr/creer-une-mini-serre-avec-des-materiaux-recuperes/" target="_blank" rel="noopener">Mini-serre à partir de matériaux récupérés (Prêt à Bricoler)</a></li><li><a href="https://www.lefruitiernormand.fr/creer-mini-serre-maison-avec-bouteille/" target="_blank" rel="noopener">Mini-serre en bouteille de 5 L (Le Fruitier Normand)</a></li><li><a href="https://gardenpedia.blog/cloche-garden-diy-designs" target="_blank" rel="noopener">Cloches de jardin DIY : 5 designs à bas coût (GardenPedia)</a></li></ul></div>
+</section>
+<p class="note" style="font-family:system-ui;font-size:.85rem;color:#666;margin-top:1.5rem">Les liens externes pointent vers des tutoriels et projets existants (Arduino, Low-tech Lab, ESPHome...). Le texte de Gressent est cité depuis cette édition retranscrite ; les montages électroniques sont donnés à titre d'inspiration.</p>
+<nav class="pagenav"><span></span><a class="centre" href="index.html">&uarr; Sommaire</a><span></span></nav>
+</main>
+<footer>Le Potager moderne, Alfred Gressent (10<sup>e</sup> édition) — numérisation Gallica/BnF, domaine public. Site non officiel.</footer>
+</body></html>

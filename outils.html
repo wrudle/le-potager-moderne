@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outils Gressent — Le Potager moderne</title>
+<link rel="stylesheet" href="style.css">
+<style>
+section.tool{background:#fffdf7;border:1px solid #e0d8c2;border-radius:12px;padding:1.2rem 1.4rem;margin:1.4rem 0;font-family:system-ui}
+section.tool h3{margin:0 0 .4rem;color:var(--vert)}
+.src{font-size:.85rem;color:#666;margin:0 0 .9rem}
+.frm{display:flex;flex-wrap:wrap;gap:1rem;align-items:end}
+.frm label{display:flex;flex-direction:column;font-size:.8rem;color:#444;gap:.25rem}
+.frm input,.frm select{padding:.45rem;border:1px solid #cbbf9f;border-radius:6px;font-size:1rem;width:170px}
+.frm .chk{flex-direction:row;align-items:center;gap:.5rem;padding-bottom:.5rem}
+.frm button{background:var(--vert);color:#fff;border:0;border-radius:8px;padding:.6rem 1.2rem;font-size:1rem;cursor:pointer}
+.out{margin-top:1rem;padding:.9rem 1.1rem;background:#f0f5ec;border-radius:8px;font-size:1rem}
+.out b{color:var(--vert)}
+.note{font-size:.8rem;color:#8a6d1a;margin:.7rem 0 0}
+</style>
+</head><body>
+<header class="site"><h1><a href="index.html">LE POTAGER MODERNE</a></h1>
+<a class="sommaire-link" href="index.html">Sommaire</a></header>
+<div class="breadcrumb-wrap" style="background:var(--papier)"><nav class="breadcrumb" style="max-width:900px;margin:0 auto;padding:.4rem 1.2rem;font-family:system-ui;font-size:.8rem;color:#666">Outils — calculateurs</nav></div>
+<main style="max-width:900px">
+
+<h2>Les calculateurs de Gressent</h2>
+<p>Quatre petits outils interactifs établis sur les chiffres exacts du <i>Potager moderne</i>. Chaque calcul indique le chapitre d'où il est tiré.</p>
+
+<section class="tool" id="budget">
+<h3>💰 Le budget de votre potager</h3>
+<p class="src">D'après la comptabilité du chapitre <a href="04-2-creation-du-potager-distribution-etendue-cloture-plan.html">Création du potager</a> : un jardin de 8 à 10 ares coûte 124 fr. par an au propriétaire qui jardine lui-même, 187 fr. s'il fait appel à un jardinier (fumier à 12 fr. la voiture, journées d'homme à 4 fr., journées de femme à 1 fr. 50, semences 20 fr.).</p>
+<div class="frm"><label>Surface de votre potager (ares) <input type="number" id="b-a" value="10" min="1" max="500"></label>
+<label class="chk"><input type="checkbox" id="b-j" checked> Je jardine moi-même</label>
+<button id="b-go">Calculer</button></div>
+<div id="b-out" class="out"></div>
+</section>
+
+<section class="tool" id="planche">
+<h3>📐 Le planteur en planches</h3>
+<p class="src">D'après les chapitres <a href="05-2-semis-repiquage-terreautage.html">Semis et repiquage</a> et <a href="04-6-assolement.html">Assolement</a> : repiquage en quinconce, et 1 mètre de fumier tassé couvre 4 mètres de terrain.</p>
+<div class="frm"><label>Longueur de la planche (m) <input type="number" id="p-l" value="10" min="1"></label>
+<label>Largeur de la planche (m) <input type="number" id="p-w" value="1.3" min="0.2" step="0.1"></label>
+<label>Distance entre les lignes (cm) <input type="number" id="p-r" value="40" min="5"></label>
+<label>Distance sur la ligne (cm) <input type="number" id="p-e" value="30" min="5"></label>
+<button id="p-go">Calculer</button></div>
+<div id="p-out" class="out"></div>
+</section>
+
+<section class="tool" id="eau">
+<h3>💧 L'arroseur</h3>
+<p class="src">D'après le chapitre <a href="04-4-arrosage.html">Arrosage</a> : les pompes de l'époque donnent 4, 2 ou 1 litres par coup de piston.</p>
+<div class="frm"><label>Volume à pomper (litres) <input type="number" id="e-v" value="200" min="1"></label>
+<label>Votre pompe
+<select id="e-p"><option value="4">N° 1 · 4 litres par coup</option><option value="2">N° 2 · 2 litres par coup</option><option value="1">N° 3 · 1 litre par coup</option></select></label>
+<label>Coups par minute <input type="number" id="e-c" value="30" min="1"></label>
+<button id="e-go">Calculer</button></div>
+<div id="e-out" class="out"></div>
+</section>
+
+<section class="tool" id="recettes">
+<h3>🧪 Les recettes de 1900</h3>
+<p class="src">D'après les chapitres <a href="04-5-engrais.html">Engrais</a> (désinfection des engrais liquides au sulfate de fer, par hectolitre) et <a href="09-5-animaux-utiles-et-animaux-nuisibles.html">Insectes nuisibles</a> (savon noir : 1 500 g pour 60 litres).</p>
+<div class="frm"><label>Recette
+<select id="r-t">
+<option value="1500">Savon noir contre les insectes · 1 500 g pour 60 L</option>
+<option value="1000">Colombine désinfectée · 1 kg de sulfate de fer par hectolitre</option>
+<option value="2000">Matières fécales · 2 kg par hectolitre</option>
+<option value="800">Urines · 800 g par hectolitre</option>
+<option value="1666">Fumier pailleux · 500 g par hectolitre (étendu de 5 fois son volume)</option>
+</select></label>
+<label>Volume à traiter (litres) <input type="number" id="r-v" value="100" min="1"></label>
+<button id="r-go">Calculer</button></div>
+<div id="r-out" class="out"></div>
+<p class="note">⚠ Ces dosages sont ceux d'un livre de 1900, reproduits à titre historique : ne les appliquez pas tels quels, les pratiques et produits ont changé.</p>
+</section>
+
+<nav class="pagenav"><span></span><a class="centre" href="index.html">&uarr; Sommaire</a><span></span></nav>
+</main>
+<footer>Le Potager moderne, Alfred Gressent (10<sup>e</sup> édition) — numérisation Gallica/BnF, domaine public. Site non officiel.</footer>
+<script>
+const euro = 4; // ordre de grandeur : 1 franc de 1900 ≈ 4 € actuels (pouvoir d'achat)
+document.getElementById('b-go').onclick = () => {
+  const a = +document.getElementById('b-a').value || 10;
+  const selfMade = document.getElementById('b-j').checked;
+  const k = a / 10; // référence du livre : 8 à 10 ares
+  const fumier = 72 * k, sem = 20 * k;
+  const travail = (selfMade ? 32 : 95) * k;
+  const total = fumier + sem + travail;
+  document.getElementById('b-out').innerHTML =
+    `Pour <b>${a} ares</b> (${(a*100).toFixed(0)} m²), à la manière de 1900 :<br>` +
+    `Fumier : ${fumier.toFixed(0)} fr. · Semences : ${sem.toFixed(0)} fr. · Main-d'œuvre : ${travail.toFixed(0)} fr.<br>` +
+    `<b>Total : ${total.toFixed(0)} francs</b> par an (≈ ${Math.round(total*euro)} € actuels, ordre de grandeur).` +
+    (selfMade ? `<br>Gressent : « avec une dépense annuelle de 124 fr., il approvisionnera abondamment sa maison de primeurs et de légumes. »` : ``);
+};
+document.getElementById('p-go').onclick = () => {
+  const L = +document.getElementById('p-l').value, w = +document.getElementById('p-w').value;
+  const row = +document.getElementById('p-r').value / 100, esp = +document.getElementById('p-e').value / 100;
+  const surf = L * w;
+  const nL = Math.max(1, Math.floor(w / row) + 1);
+  const nP = Math.max(1, Math.floor(L / esp) + 1);
+  const n = nL * nP;
+  const fumier = surf / 4;
+  document.getElementById('p-out').innerHTML =
+    `Planche de <b>${L} m × ${w} m</b> = ${surf.toFixed(1)} m²<br>` +
+    `${nL} ligne(s), ${nP} plants par ligne en quinconce : <b>${n} plants</b><br>` +
+    `Fumure d'après le livre (1 m³ tassé pour 4 m²) : <b>${fumier.toFixed(1)} m³ de fumier</b>`;
+};
+document.getElementById('e-go').onclick = () => {
+  const v = +document.getElementById('e-v').value, p = +document.getElementById('e-p').value, c = +document.getElementById('e-c').value;
+  const coups = Math.ceil(v / p);
+  const min = coups / c;
+  document.getElementById('e-out').innerHTML =
+    `Pour pomper <b>${v} litres</b> avec la pompe n°${p === 4 ? 1 : p === 2 ? 2 : 3} :<br>` +
+    `<b>${coups} coups de piston</b>, soit environ <b>${min < 60 ? Math.round(min) + ' minutes' : (min/60).toFixed(1) + ' heures'}</b> à ${c} coups par minute.`;
+};
+document.getElementById('r-go').onclick = () => {
+  const base = +document.getElementById('r-t').value, v = +document.getElementById('r-v').value;
+  const g = Math.round(base * v / 100 * 10) / 10;
+  const label = document.getElementById('r-t').selectedOptions[0].text.split(' ·')[0];
+  document.getElementById('r-out').innerHTML =
+    `Pour <b>${v} litres</b> : <b>${g >= 1000 ? (g/1000).toFixed(2).replace('.',',') + ' kg' : Math.round(g) + ' g'}</b> (${label.toLowerCase()}).`;
+};
+document.querySelectorAll('button').forEach(b => b.click());
+</script></body></html>
