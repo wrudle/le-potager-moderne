@@ -30,3 +30,14 @@ footer { text-align:center; font-size:.75rem; color:#777; padding:1.5rem; font-f
 .hero .t { font-size:2rem; color:var(--vert); letter-spacing:.08em; }
 .hero .s { font-style:italic; color:#555; }
 .meta { font-family:system-ui; font-size:.75rem; color:#888; }
+
+
+/* Annotations de retranscription */
+aside.corr-note{margin:1.4rem 0;padding:1rem 1.2rem;background:#fdf6e8;border:1px solid #e8c98a;border-left:4px solid #d4a017;border-radius:0 10px 10px 0;font-family:system-ui;font-size:.92rem}
+aside.corr-note[data-kind="manquant"]{border-left-color:#8a6d1a}
+.corr-head{font-weight:bold;color:#8a6d1a;margin-bottom:.4rem;font-size:.95rem}
+.corr-note p{margin:0 0 .7rem}
+.corr-actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.corr-actions a{color:var(--lien);text-decoration:underline;font-size:.88rem}
+a.corr-btn{background:var(--vert);color:#fff !important;text-decoration:none !important;padding:.4rem .9rem;border-radius:8px}
+a.corr-btn:hover{background:#3d6844}
