@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Histoire du livre — Le Potager moderne</title>
+<link rel="stylesheet" href="style.css">
+<style>section.scene{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;padding:2.6rem 0;border-bottom:1px dashed #d8cfb4;opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}
+section.scene.on{opacity:1;transform:none}
+section.scene:nth-of-type(even) .txt{order:2}
+section.scene h3{font-size:1.5rem;color:var(--vert);margin-top:0}
+section.scene figure{margin:0;background:#fff;border:1px solid #e0d8c2;border-radius:10px;padding:.6rem}
+section.scene img{width:100%;height:auto;border-radius:6px;mix-blend-mode:multiply}
+section.scene figcaption{font-family:system-ui;font-size:.8rem;color:#777;padding:.4rem 0 0;text-align:center}
+.fin{text-align:center;padding:2.5rem 0;font-family:system-ui}
+@media(max-width:700px){section.scene{grid-template-columns:1fr}}</style>
+</head><body>
+<header class="site"><h1><a href="index.html">LE POTAGER MODERNE</a></h1>
+<a class="sommaire-link" href="index.html">Sommaire</a></header>
+<div class="breadcrumb-wrap" style="background:var(--papier)"><nav class="breadcrumb" style="max-width:960px;margin:0 auto;padding:.4rem 1.2rem;font-family:system-ui;font-size:.8rem;color:#666">Découvertes — animation</nav></div>
+<main style="max-width:960px">
+<h2>L'histoire du <i>Potager moderne</i></h2>
+<p style="font-size:1.05rem">De Sannois à Gallica : faites défiler pour suivre le voyage d'un livre de jardinage devenu site web, 163 ans après sa parution.</p>
+<section class="scene">
+<div class="txt"><h3>Un homme, un jardin</h3><p>Sannois, deuxième moitié du XIX<sup>e</sup> siècle. Alfred Gressent (1818-1893), ancien enseignant d'Orléans devenu arboriculteur, ouvre un jardin-fruitier école dans son village. Il y forme les maîtres des écoles normales et les jardiniers de toute la France.</p></div>
+<figure><img src="images/fig-005-plan-du-potager.png" alt="Le plan du potager, planche du livre" loading="lazy"><figcaption>Le plan du potager, planche du livre</figcaption></figure>
+</section><section class="scene">
+<div class="txt"><h3>1863 : le traité</h3><p>Il publie <i>Le Potager moderne</i>, « traité complet de la culture des légumes intensive et extensive pour tous les climats de la France ». Le livre vulgarise les méthodes des maraîchers d'Orléans : culture intensive, couches, châssis, cloches, assolement. Il sera réédité des dizaines de fois.</p></div>
+<figure><img src="images/fig-031-assolement-du-potager.png" alt="L&#x27;assolement du potager" loading="lazy"><figcaption>L&#x27;assolement du potager</figcaption></figure>
+</section><section class="scene">
+<div class="txt"><h3>Un classique, même chez Flaubert</h3><p>Flaubert le lit pour écrire <i>Bouvard et Pécuchet</i>. L'<i>Almanach Gressent</i> paraît chaque année de 1866 jusqu'après la mort de l'auteur : le potager à la Gressent devient une culture populaire.</p></div>
+<figure><img src="images/fig-090-planche-dressee-pour-un-repiquage.png" alt="Planche dressée pour un repiquage" loading="lazy"><figcaption>Planche dressée pour un repiquage</figcaption></figure>
+</section><section class="scene">
+<div class="txt"><h3>Un siècle plus tard : Gallica</h3><p>La BnF numérise la 10<sup>e</sup> édition : 1048 pages scannées, accessibles à tous sur <a href='https://gallica.bnf.fr/ark:/12148/bpt6k146839q' target='_blank' rel='noopener'>Gallica</a>. Le texte y sommeille sous forme d'images TIFF compressées en CCITT G4, lisibles à l'œil, mais pas par une machine.</p></div>
+<figure><img src="images/fig-033-tranchee-pour-couche-chaude.png" alt="Tranchée pour couche chaude, gravure du livre" loading="lazy"><figcaption>Tranchée pour couche chaude, gravure du livre</figcaption></figure>
+</section><section class="scene">
+<div class="txt"><h3>2026 : la retranscription</h3><p>Chaque page est décodée, soumise à un OCR moderne, puis nettoyée : folios retirés, texte segmenté en 100 sections, 178 gravures extraites de leurs cadres. Les renvois « voir page », les mentions de légumes et la table des matières deviennent des liens hypertextes.</p></div>
+<figure><img src="images/fig-072-plantoir.png" alt="Plantoir, gravure extraite automatiquement" loading="lazy"><figcaption>Plantoir, gravure extraite automatiquement</figcaption></figure>
+</section><section class="scene">
+<div class="txt"><h3>Le livre revit</h3><p>100 sections, 178 figures légendées, 1311 liens, un calendrier des cultures, un glossaire, une recherche plein texte : le traité de 1863 est redevenu un objet vivant, navigable, gratuit et libre.</p></div>
+<figure><img src="images/fig-039-cloches-a-bouton.png" alt="Cloches à bouton" loading="lazy"><figcaption>Cloches à bouton</figcaption></figure>
+</section>
+<div class="fin"><p>Texte intégral, recherche et fiches : tout commence au <a href="index.html">sommaire</a>.</p></div>
+<nav class="pagenav"><span></span><a class="centre" href="index.html">&uarr; Sommaire</a><span></span></nav>
+</main>
+<footer>Le Potager moderne, Alfred Gressent (10<sup>e</sup> édition) — numérisation Gallica/BnF, domaine public. Site non officiel.</footer>
+<script>const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')}),{threshold:.2});
+document.querySelectorAll('.scene').forEach(el=>io.observe(el));</script></body></html>
